@@ -67,4 +67,17 @@ post_install do |installer|
       config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
     end
   end
+
+  # Clamp vendored pod bundle/framework MinimumOSVersion (e.g. CASPromoResources 26.2, AppLovinSDK 100.0)
+  # to 15.0 so iOS 18 real devices do not reject installation.
+  pods_root = installer.sandbox.root.to_s
+  Dir.glob(File.join(pods_root, '**', 'Info.plist')).each do |plist_path|
+    next unless File.file?(plist_path)
+    val = `/usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "#{plist_path}" 2>/dev/null`.strip
+    next if val.empty?
+    major = val.split('.').first.to_i
+    if major > 15
+      system('/usr/libexec/PlistBuddy', '-c', 'Set :MinimumOSVersion 15.0', plist_path)
+    end
+  end
 end
