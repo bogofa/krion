@@ -45,7 +45,6 @@ target 'Runner' do
   pod 'CleverAdsSolutions-SDK/StartIO', $casVersion
   pod 'CleverAdsSolutions-SDK/HyprMX', $casVersion
   pod 'CleverAdsSolutions-SDK/Ogury', $casVersion
-  pod 'CleverAdsSolutions-SDK/Prado', $casVersion
   pod 'CleverAdsSolutions-SDK/Smaato', $casVersion
   pod 'CleverAdsSolutions-SDK/Maticoo', $casVersion
   pod 'CleverAdsSolutions-SDK/Verve', $casVersion

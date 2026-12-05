@@ -162,9 +162,6 @@ PODS:
   - CASMediationPangle (8.3.0.8.0):
     - Ads-Global (= 8.3.0.8)
     - CleverAdsSolutions-Base
-  - CASMediationPrado (10.1.5.1):
-    - CleverAdsSolutions-Base
-    - PradoSDK (= 10.1.5)
   - CASMediationPubMatic (5.4.0.0):
     - CleverAdsSolutions-Base
     - OpenWrapSDK (= 5.4.0)
@@ -276,9 +273,6 @@ PODS:
   - CleverAdsSolutions-SDK/Pangle (4.8.3):
     - CASMediationPangle (= 8.3.0.8.0)
     - CleverAdsSolutions-Base (= 4.8.3)
-  - CleverAdsSolutions-SDK/Prado (4.8.3):
-    - CASMediationPrado (= 10.1.5.1)
-    - CleverAdsSolutions-Base (= 4.8.3)
   - CleverAdsSolutions-SDK/PubMatic (4.8.3):
     - CASMediationPubMatic (= 5.4.0.0)
     - CleverAdsSolutions-Base (= 4.8.3)
@@ -331,6 +325,11 @@ PODS:
   - HyBid/RewardedVideo (3.9.2):
     - HyBid/Core
   - HyprMX (6.4.7)
+  - in_app_purchase_storekit (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - in_app_review (2.0.0):
+    - Flutter
   - InMobiSDK (11.5.0)
   - IronSourceAdQualitySDK (9.12.1)
   - IronSourceSDK (9.6.0.0):
@@ -400,7 +399,6 @@ PODS:
     - OguryCore (= 2.3.1)
   - OMSDK_Ogury (1.6.10)
   - OpenWrapSDK (5.4.0)
-  - PradoSDK (10.1.5)
   - shared_preferences_foundation (0.0.1):
     - Flutter
     - FlutterMacOS
@@ -444,6 +442,8 @@ PODS:
   - UnityAds (4.20.1):
     - UnityCoherenceLib (= 0.1.0)
   - UnityCoherenceLib (0.1.0)
+  - url_launcher_ios (0.0.1):
+    - Flutter
   - VungleAds (7.7.7)
   - YandexMobileAds (8.6.0):
     - AppMetricaAdSupport (>= 6.7.0, ~> 6.7)
@@ -469,14 +469,16 @@ DEPENDENCIES:
   - CleverAdsSolutions-SDK/Monetrix (= 4.8.3)
   - CleverAdsSolutions-SDK/Ogury (= 4.8.3)
   - CleverAdsSolutions-SDK/Optimal (= 4.8.3)
-  - CleverAdsSolutions-SDK/Prado (= 4.8.3)
   - CleverAdsSolutions-SDK/PubMatic (= 4.8.3)
   - CleverAdsSolutions-SDK/Smaato (= 4.8.3)
   - CleverAdsSolutions-SDK/StartIO (= 4.8.3)
   - CleverAdsSolutions-SDK/SuperAwesome (= 4.8.3)
   - CleverAdsSolutions-SDK/Verve (= 4.8.3)
   - Flutter (from `Flutter`)
+  - in_app_purchase_storekit (from `.symlinks/plugins/in_app_purchase_storekit/darwin`)
+  - in_app_review (from `.symlinks/plugins/in_app_review/ios`)
   - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+  - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
 
 SPEC REPOS:
   https://github.com/cleveradssolutions/CAS-Specs.git:
@@ -502,7 +504,6 @@ SPEC REPOS:
     - CASMediationMonetrix
     - CASMediationOgury
     - CASMediationPangle
-    - CASMediationPrado
     - CASMediationPubMatic
     - CASMediationSmaato
     - CASMediationStartIO
@@ -562,7 +563,6 @@ SPEC REPOS:
     - OgurySdk
     - OMSDK_Ogury
     - OpenWrapSDK
-    - PradoSDK
     - smaato-ios-sdk
     - StartAppSDK
     - SuperAwesome
@@ -581,8 +581,14 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/clever_ads_solutions/ios"
   Flutter:
     :path: Flutter
+  in_app_purchase_storekit:
+    :path: ".symlinks/plugins/in_app_purchase_storekit/darwin"
+  in_app_review:
+    :path: ".symlinks/plugins/in_app_review/ios"
   shared_preferences_foundation:
     :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+  url_launcher_ios:
+    :path: ".symlinks/plugins/url_launcher_ios/ios"
 
 SPEC CHECKSUMS:
   Ads-Global: a4673f9ac1c059ecbe05139891c202d224d7260d
@@ -634,7 +640,6 @@ SPEC CHECKSUMS:
   CASMediationMonetrix: c6e47764b462a6b02d653efa5e4f6e40ab6f52bb
   CASMediationOgury: 83b488fd06db4fbe9d3b9ed57d6afab220cad91a
   CASMediationPangle: 505cf3b17ce3d28a3530ae40b08b7a0d0b50f747
-  CASMediationPrado: 5f8139b26c556090e5c6813df0e09767d671ef02
   CASMediationPubMatic: 784526deb5e17bb56acc7f33eb42ff6bda56b33c
   CASMediationSmaato: 6c0a959eb2392544a821838c679b7a86505c6454
   CASMediationStartIO: 874f69fe9fdd202ea54ee505ee6420e3d9c455ee
@@ -655,6 +660,8 @@ SPEC CHECKSUMS:
   GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
   HyBid: 32be5ddb964d33401f42b0ffc5109cb9c4146eee
   HyprMX: 8c6487079a7930a34bc1a24fff458cd4a9ccf5e2
+  in_app_purchase_storekit: 22cca7d08eebca9babdf4d07d0baccb73325d3c8
+  in_app_review: 7dd1ea365263f834b8464673f9df72c80c17c937
   InMobiSDK: ee7350ea87b96ace338bf4443a0fcb8f9b7b0af3
   IronSourceAdQualitySDK: 76b97d962bd80f4c904c536766f320c59e2221cb
   IronSourceSDK: fd05921e1ed23cc69e6eb21477e6b86230c98e2e
@@ -669,7 +676,6 @@ SPEC CHECKSUMS:
   OgurySdk: 9ffc05980152670a9b8200087e4e2dffeb954272
   OMSDK_Ogury: 9542e4337e65143c95293ff289cae97fcd92ee4f
   OpenWrapSDK: b1042d66ffbc65769c1c64e2a18a000d10cf5f2e
-  PradoSDK: db2a638b5a0d9263a14d8ad62fe321b16836ae32
   shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
   smaato-ios-sdk: 3be30871034681e9eec9a286951edf7065b9f18c
   StartAppSDK: 3b89bb3dbcce1b20edf37fab7b61fe500273f5a1
@@ -677,11 +683,12 @@ SPEC CHECKSUMS:
   SwiftyXMLParser: 9b98995235961881322015ebe38d1f3d7c953bd7
   UnityAds: 70ddc29f85c2e26967afca937e5379118f435747
   UnityCoherenceLib: d9be08c5b9c2880cb220c7ecd643f97ebda422b7
+  url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
   VungleAds: eb9e96673ce5699a38458e61ee70a997228af88a
   YandexMobileAds: c1fc595860945630cc0ed0ebed1fa23ab6c5ce17
   YsoNetworkSDK: 6f3a83ca3c859b50d28e00bf3ebbd0d9d100461b
   zMaticoo: 8e640da320a2fe0892c20dcc7d3e5be7725de7a5
 
-PODFILE CHECKSUM: 2296ad740c1d76a20e4682db405e9db604765802
+PODFILE CHECKSUM: c61272615b5d9e8e8ae62c0a67adaecf7bbe892a
 
 COCOAPODS: 1.17.0
