@@ -1,0 +1,12 @@
+{
+  "frames": 8,
+  "frame_w": 51,
+  "frame_h": 53,
+  "fps": 16,
+  "loop": false,
+  "anchor": [
+    25,
+    50
+  ],
+  "layout": "strip"
+}

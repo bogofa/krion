@@ -1,0 +1,97 @@
+[
+ {
+  "id": "g-borders-germany",
+  "theme": "geography",
+  "text": "Name a country that borders Germany.",
+  "gem": "Denmark",
+  "fact": "Germany's only land neighbour to the north.",
+  "tiers": {
+   "bubble": "France",
+   "shoal": "Netherlands|Holland|The Netherlands; Poland",
+   "pearl": "Switzerland; Belgium",
+   "abyssal": "Austria; Luxembourg; Czechia|Czech Republic"
+  },
+  "never": [
+   "Prussia"
+  ]
+ },
+ {
+  "id": "g-south-america",
+  "theme": "geography",
+  "text": "Name a country in South America.",
+  "gem": "Suriname|Surinam",
+  "fact": "South America's smallest country by area and population, and the only one where Dutch is official.",
+  "tiers": {
+   "bubble": "Brazil",
+   "shoal": "Argentina; Chile",
+   "pearl": "Colombia; Venezuela; Peru",
+   "abyssal": "Uruguay; Ecuador; Bolivia; Guyana; Paraguay"
+  }
+ },
+ {
+  "id": "g-us-states",
+  "theme": "geography",
+  "text": "Name a US state.",
+  "gem": "Delaware",
+  "fact": "'The First State': the first to ratify the US Constitution, in 1787.",
+  "tiers": {
+   "bubble": "Washington; California; Texas",
+   "shoal": "Florida; Virginia; Ohio; Michigan; Georgia; Colorado; Illinois; Pennsylvania; Arizona; Kansas; Wisconsin",
+   "pearl": "Iowa; New York; Massachusetts; Minnesota; Indiana; Oregon; Kentucky; Oklahoma; Maryland; Alabama; Missouri; Utah; Hawaii; Tennessee; Alaska",
+   "abyssal": "Louisiana; Mississippi; Maine; Connecticut; Montana; Arkansas; Nevada; Nebraska; Idaho; Vermont; Wyoming; New Mexico; New Jersey; West Virginia; South Carolina; North Carolina; South Dakota; North Dakota; New Hampshire; Rhode Island"
+  }
+ },
+ {
+  "id": "g-african-rivers",
+  "theme": "geography",
+  "text": "Name a river in Africa.",
+  "gem": "Okavango",
+  "fact": "It never reaches the sea: it fans out into a huge inland delta in Botswana.",
+  "tiers": {
+   "bubble": "Congo; Nile; Niger; Zambezi",
+   "shoal": "Orange River|Orange; Volta; Tana; Juba; Blue Nile; White Nile; Great Fish River; Limpopo",
+   "pearl": "Benue; Vaal; Senegal River|Senegal; Sabi|Save; Kasai; Chari|Shari; Gambia River|Gambia; Black Volta; White Volta; Luangwa; Kafue; Atbara; Ubangi",
+   "abyssal": "Sobat; Kagera; Draa; Lualaba; Rufiji; Akagera; Sanaga; Cunene|Kunene; Komati; Shebelle; Cuanza|Kwanza; Ogooue|Ogowe; Sebou; Medjerda; Uele; Ruvuma; Moulouya; Ruzizi"
+  }
+ },
+ {
+  "id": "g-europe-capitals",
+  "theme": "geography",
+  "text": "Name the capital city of a European country.",
+  "gem": "Valletta",
+  "fact": "Malta's capital is the smallest capital city in the European Union by area.",
+  "tiers": {
+   "bubble": "London; Paris; Rome",
+   "shoal": "Moscow; Berlin; Madrid; Edinburgh; Dublin; Amsterdam; Brussels; Vienna; Athens; Cardiff; Belfast; Stockholm",
+   "pearl": "Sofia; Copenhagen; Warsaw; Prague; Monaco; Lisbon; Luxembourg|Luxembourg City; Budapest; Oslo; Helsinki; Ankara; Belgrade; Bucharest; Bern; Minsk; Sarajevo",
+   "abyssal": "Kyiv|Kiev; Baku; Riga; Zagreb; Vilnius; Tbilisi; Reykjavik; Vatican City|Vatican; Tallinn; Astana; Bratislava; Yerevan; Skopje; Ljubljana; Nicosia; Tirana; Pristina; San Marino; Chisinau; Podgorica; Vaduz; Andorra la Vella"
+  }
+ },
+ {
+  "id": "g-mountain-ranges",
+  "theme": "geography",
+  "text": "Name a mountain range.",
+  "gem": "Rwenzori|Ruwenzori|Rwenzori Mountains",
+  "fact": "Africa's 'Mountains of the Moon', with glaciers almost on the equator.",
+  "tiers": {
+   "bubble": "Alps; Rockies|Rocky Mountains; Andes; Himalayas",
+   "shoal": "Black Forest; Caucasus; Alaska Range; Brooks Range; Cascades|Cascade Range; Pyrenees; Sierra Nevada; Atlas Mountains|Atlas; Scottish Highlands|Highlands; Jura; Southern Alps",
+   "pearl": "Urals|Ural Mountains; Ozarks; Annapurna; Rif; Snowdonia; Dolomites; Appalachians|Appalachian Mountains; Scandinavian Mountains; Catskills; Adirondacks; Altai; Pennines; Smoky Mountains|Great Smoky Mountains; Ethiopian Highlands; Vosges; Taurus Mountains",
+   "abyssal": "Balkan Mountains|Balkans; Carpathians; Apennines; Hindu Kush; Karakoram; Blue Ridge Mountains; Harz; Drakensberg; Sierra Madre; Tian Shan; Kunlun; Zagros; Tatras|Tatra Mountains; Great Dividing Range; Pamirs|Pamir; Elburz|Alborz; Ahaggar|Hoggar; Sierra Madre Oriental; Cantabrian Mountains; Simien Mountains; Sierra Madre Occidental; Transantarctic Mountains; Dinaric Alps; Hengduan"
+  }
+ },
+ {
+  "id": "g-island-nations",
+  "theme": "geography",
+  "text": "Name a country that is made up of islands.",
+  "gem": "Nauru",
+  "fact": "The world's smallest island country, about 21 square kilometres.",
+  "tiers": {
+   "bubble": "Japan; Ireland; Singapore",
+   "herring": "Australia",
+   "shoal": "Philippines; Indonesia; Cuba; Taiwan; Jamaica; Iceland; Haiti; Cyprus; Fiji; Bahrain",
+   "pearl": "United Kingdom|UK|Britain|Great Britain; Malta; Bahamas; Barbados; New Zealand; Madagascar; Samoa; Maldives; Mauritius; Brunei; Tonga; Marshall Islands; Grenada; Dominica",
+   "abyssal": "Seychelles; Vanuatu; Solomon Islands; Sri Lanka; Palau; Micronesia; Dominican Republic; Kiribati; Saint Lucia|St Lucia; Comoros; Tuvalu; East Timor|Timor-Leste; Cape Verde|Cabo Verde; Trinidad and Tobago; Papua New Guinea; Antigua and Barbuda; Saint Vincent and the Grenadines; Saint Kitts and Nevis; Sao Tome and Principe|São Tomé and Príncipe"
+  }
+ }
+]

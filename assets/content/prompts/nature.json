@@ -1,0 +1,95 @@
+[
+ {
+  "id": "n-wild-cats",
+  "theme": "nature",
+  "text": "Name a species of wild cat.",
+  "gem": "Pallas's cat|Pallas cat|manul",
+  "fact": "A fluffy cat of the cold Central Asian steppes with unusually round pupils.",
+  "tiers": {
+   "bubble": "Tiger; Lion",
+   "shoal": "Panther|Black panther; Leopard; Jaguar; Bay cat|Bornean bay cat; Cougar|Puma|Mountain lion; Fishing cat; Sand cat; Cheetah",
+   "pearl": "Lynx|Eurasian lynx; Wildcat|European wildcat; Jungle cat; Bobcat; Snow leopard; Leopard cat; Chinese mountain cat; Ocelot; African golden cat; Asian golden cat; Flat-headed cat",
+   "abyssal": "Canada lynx; African wildcat; Serval; Caracal; Clouded leopard; Marbled cat; Iberian lynx; Rusty-spotted cat; Black-footed cat; Pampas cat; Margay; Andean mountain cat|Andean cat; Sunda clouded leopard; Geoffroy's cat; Jaguarundi; Kodkod|Guigna; Oncilla"
+  }
+ },
+ {
+  "id": "n-flightless-birds",
+  "theme": "nature",
+  "text": "Name a bird that can't fly.",
+  "gem": "Kakapo|Kākāpō",
+  "fact": "A plump, nocturnal New Zealand parrot: the world's only flightless parrot.",
+  "tiers": {
+   "bubble": "Penguin; Kiwi",
+   "herring": "Dodo",
+   "shoal": "Ostrich; Emu; Rhea; Moa; Elephant bird; Little penguin|Fairy penguin; King penguin",
+   "pearl": "African penguin; Emperor penguin; Steamer duck; Guam rail; Campbell teal|Campbell Island teal; Okinawa rail; Auckland teal; Humboldt penguin; Macaroni penguin; Cassowary",
+   "abyssal": "Galapagos penguin; Weka; Yellow-eyed penguin; Gentoo penguin; Great auk; Inaccessible Island rail; Takahe|Takahē; Galapagos cormorant|Flightless cormorant; Kagu; Chinstrap penguin; Rockhopper penguin; Adelie penguin|Adélie penguin; Aptornis; Lord Howe woodhen"
+  }
+ },
+ {
+  "id": "n-trees",
+  "theme": "nature",
+  "text": "Name a type of tree.",
+  "gem": "Dragon blood tree|Dragon's blood tree",
+  "fact": "An umbrella-shaped tree from Socotra whose resin is blood red.",
+  "tiers": {
+   "bubble": "Apple; Palm|Palm tree; Oak; Pine; Maple",
+   "herring": "Christmas tree",
+   "shoal": "Cherry; Ash; Fig; Olive; Holly; Cedar; Cinnamon; Willow; Walnut; Hazel; Birch; Plane tree|London plane; Fir; Chestnut; Aspen; Spruce; Elm; Ebony",
+   "pearl": "Box|Boxwood; Elder|Elderberry; Rowan; Mahogany; Beech; Cypress; Hawthorn; Redwood; Magnolia; Linden|Lime tree; Juniper; Mulberry; Rubber tree; Hickory; Poplar; Yew; Eucalyptus; Acacia; Rosewood; Alder; Sycamore; Mangrove; Joshua tree; Hemlock; Red maple; Teak; Sequoia; Japanese maple; Sugar maple",
+   "abyssal": "Monkey puzzle; Sandalwood; Tamarind; Cork oak; Scots pine; Banyan; Wisteria; Dogwood; Black walnut; Larch; Persimmon; Paper birch; Silver birch; Balsa; Ironwood; Horse chestnut; Neem; Douglas fir; Ginkgo; Sumac; Sassafras; Breadfruit; Baobab; Weeping willow; Jacaranda; Tulip tree; Kauri; Hornbeam; Catalpa; Laburnum; Western red cedar; Kapok; Sweetgum; Quaking aspen; Bristlecone pine; Wych elm; Baldcypress|Bald cypress; Whitebeam"
+  }
+ },
+ {
+  "id": "n-shell-animals",
+  "theme": "nature",
+  "text": "Name an animal that has a shell.",
+  "gem": "Armadillo",
+  "fact": "The only living mammals that grow a bony shell of armour plates.",
+  "tiers": {
+   "bubble": "Turtle; Shrimp; Crab",
+   "shoal": "Snail; Lobster; Oyster; Tortoise; Clam; Box turtle; Prawn; Nautilus; Crayfish|Crawfish; Conch; Scallop",
+   "pearl": "Mussel; King crab; Abalone; Sea snail; Spider crab; Krill; Barnacle; Cuttlefish; Coconut crab; Water flea; Periwinkle; Pangolin; Cockle; Terrapin; Ammonite",
+   "abyssal": "Limpet; Giant clam; Argonaut; Hermit crab; Razor clam; Horseshoe crab; Mantis shrimp; Slipper lobster; Quahog; Tusk shell; Whelk; Copepod; Chiton; Sea urchin; Brachiopod; Cowrie; Ostracod; Woodlouse|Pill bug; Geoduck; Leatherback turtle; Glyptodont"
+  }
+ },
+ {
+  "id": "n-venomous-snakes",
+  "theme": "nature",
+  "text": "Name a venomous snake.",
+  "gem": "Boomslang",
+  "fact": "A shy, rear-fanged tree snake from sub-Saharan Africa with potent venom.",
+  "tiers": {
+   "bubble": "Cobra; Viper; Rattlesnake; King cobra",
+   "shoal": "Sea snake; Asp; Tiger snake; Coral snake; Adder; Indian cobra; Sidewinder; Cape cobra; Copperhead; Pit viper",
+   "pearl": "Spitting cobra; Bushmaster; Cottonmouth|Water moccasin; Eastern brown snake|Brown snake; Fer-de-lance; Twig snake|Vine snake; Taipan; Asp viper; Krait; Horned viper; Timber rattlesnake; Russell's viper; Rhinoceros viper; Eyelash viper; Death adder",
+   "abyssal": "Habu; Black mamba; Green mamba; Puff adder; Mojave rattlesnake; Eastern diamondback|Diamondback; Lancehead; Saw-scaled viper; Inland taipan; Sea krait; Banded krait; Mulga snake|King brown; Malayan pit viper; Hognose snake; Gaboon viper; Golden lancehead; Massasauga; Mamushi; Many-banded krait; Red-bellied black snake; Belcher's sea snake"
+  }
+ },
+ {
+  "id": "n-marsupials",
+  "theme": "nature",
+  "text": "Name a marsupial.",
+  "gem": "Numbat",
+  "fact": "A striped Western Australian termite-eater that can eat about 20,000 termites a day.",
+  "tiers": {
+   "bubble": "Kangaroo; Koala",
+   "shoal": "Wallaby; Wombat; Bandicoot; Red kangaroo; Tree kangaroo; Opossum|Possum; Tasmanian devil; Sugar glider",
+   "pearl": "Greater glider; Bilby; Wallaroo; Honey possum; Thylacine|Tasmanian tiger; Rock wallaby; Quoll; Quokka; Water opossum|Yapok; Virginia opossum; Antechinus",
+   "abyssal": "Eastern grey kangaroo; Marsupial mole; Shrew opossum; Bettong; Cuscus; Ringtail possum; Monito del monte; Brushtail possum; Pademelon; Potoroo; Dunnart; Kowari; Mulgara; Planigale; Phascogale; Feathertail glider"
+  }
+ },
+ {
+  "id": "n-whales",
+  "theme": "nature",
+  "text": "Name a type of whale.",
+  "gem": "Bowhead|Bowhead whale",
+  "fact": "An Arctic whale that can live for more than 200 years.",
+  "tiers": {
+   "bubble": "Blue whale; Killer whale|Orca; Humpback; Sperm whale",
+   "shoal": "Grey whale|Gray whale; Beluga; Fin whale",
+   "pearl": "Right whale; Pilot whale; Narwhal; Minke; Southern right whale; Sei whale; False killer whale; Rice's whale; Dwarf sperm whale; Beaked whale; Melon-headed whale; Strap-toothed whale",
+   "abyssal": "Spade-toothed whale; North Atlantic right whale; Pygmy right whale; Pygmy killer whale; Pygmy sperm whale; Northern bottlenose whale|Bottlenose whale; Antarctic minke whale; Shepherd's beaked whale; Bryde's whale; Baird's beaked whale; Cuvier's beaked whale; Omura's whale; Blainville's beaked whale; Sowerby's beaked whale"
+  }
+ }
+]
