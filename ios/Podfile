@@ -35,8 +35,8 @@ target 'Runner' do
   use_frameworks! :linkage => :static
   use_modular_headers!
 
-  # CAS.AI Optimal mediation bundle
-  pod 'CleverAdsSolutions-SDK/Optimal', $casVersion
+  # CAS.AI static-only GoogleAds adapter (avoids embedded dynamic ad frameworks)
+  pod 'CleverAdsSolutions-SDK/GoogleAds', $casVersion
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
   target 'RunnerTests' do
