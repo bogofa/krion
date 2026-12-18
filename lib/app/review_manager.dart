@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class ReviewManager {
   static const String appStoreId = '6843434215';
-  static const String _kLastReviewPromptMs = 'gd_last_review_prompt_ms';
+  static const String _kLastReviewPromptMs = 'krakio_last_review_prompt_ms_v2';
   static const Duration _cooldown = Duration(days: 30);
 
   final SharedPreferences _prefs;

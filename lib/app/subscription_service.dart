@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class SubscriptionService extends ChangeNotifier {
   static const String weeklyProductId = 'krakion.trivia.weekly';
-  static const String _kIsPremium = 'gd_is_premium';
+  static const String _kIsPremium = 'krakio_is_premium_v2';
 
   final SharedPreferences _prefs;
   InAppPurchase? _iapInstance;
